@@ -2,23 +2,23 @@
 
 
 ***
-##GitHub
-    ###Websites
+GitHub
+    Websites
     [GitHub Help Pages](https://help.github.com/)
     [GitHub Guides](https://guides.github.com/)
-    ###Cheat Sheets
+    Cheat Sheets
     [GitHub Cheat Sheet (Official)](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
-    ###Books
+    Books
     [Introducing GitHub](http://shop.oreilly.com/product/0636920067634.do) [We own this book]
-    ###Courses
+    Courses
 ***
 
-##JavaScript
-    ###Websites
+JavaScript
+    Websites
     [Eloquent JavaScript](https://eloquentjavascript.net/)
-    ###Cheat Sheets
+    Cheat Sheets
 
-    ###Books
+    Books
     [Eloquent JavaScript](https://eloquentjavascript.net/)
-    ###Courses
+    Courses
 
