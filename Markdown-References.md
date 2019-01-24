@@ -1,13 +1,14 @@
 ***
 # UNDER CONSTRUCTION
 ## Websites
-* [Eloquent JavaScript](https://eloquentjavascript.net/)
+* [Markdown Syntax](https://daringfireball.net/projects/markdown/syntax)
 ## Cheat Sheets
-* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#images) by [Adam Pritchard](https://github.com/adam-p)
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#images)
 ## Books
-* [Eloquent JavaScript](https://eloquentjavascript.net/)
+* [The Markdown Guide](https://www.markdownguide.org/book/)
 ## Courses
-* [The Complete JavaScript Course 2019: Build Real Projects!](https://www.udemy.com/the-complete-javascript-course/)
+* [Markdown Basics](https://teamtreehouse.com/library/markdown-basics)
+* [Markdown Tutorial](https://www.markdowntutorial.com/)
 
 ***
 
