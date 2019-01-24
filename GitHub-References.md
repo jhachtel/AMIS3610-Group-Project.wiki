@@ -8,7 +8,6 @@
 ### Books
 * [Introducing GitHub](http://shop.oreilly.com/product/0636920067634.do) [We own this book]
 ### Courses
-* Course one
 ***
 ***
 
