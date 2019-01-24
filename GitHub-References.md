@@ -1,8 +1,5 @@
-# Members of our group find these references useful
-
 ***
-## **GitHub**
-[Git and GitHub Learning Resources](https://help.github.com/articles/git-and-github-learning-resources/) (Official Page)
+**[Git and GitHub Learning Resources](https://help.github.com/articles/git-and-github-learning-resources/) (Official Page)**
 ### Websites
 * [GitHub Help Pages](https://help.github.com/)
 * [GitHub Guides](https://guides.github.com/)
