@@ -5,5 +5,26 @@
 
 **Wikis use Markdown for formatting:** [Markdown Syntax Reference](https://daringfireball.net/projects/markdown/syntax)
 
+***
+***
 ## Reference Pages
-[[GitHub References]]
+***
+### GitHub
+* [[GitHub References]]
+* [[Markdown References]]
+***
+### Languages
+* [[.NET References]]
+* [[Angular References]]
+* [[C# References]]
+* [[CSS References]]
+* [[HTML References]]
+* [[Java References]]
+* [[JavaScript References]]
+* [[Node.js References]]
+* [[Python References]]
+***
+### Other
+* [[LaTeX References]]
+***
+***
