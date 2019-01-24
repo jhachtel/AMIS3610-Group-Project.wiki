@@ -3,6 +3,7 @@
 ### Websites
 * [GitHub Help Pages](https://help.github.com/)
 * [GitHub Guides](https://guides.github.com/)
+    * [Git Handbook](https://guides.github.com/introduction/git-handbook/)
 ### Cheat Sheets
 * [GitHub Cheat Sheet (Official)](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 ### Books
