@@ -1,12 +1,17 @@
 ***
 # UNDER CONSTRUCTION
 ## Websites
-* [Eloquent JavaScript](https://eloquentjavascript.net/)
+* [Python Documentation](https://www.python.org/doc/)
 ## Cheat Sheets
-* [Beginners' Essential JavaScript Cheat Sheet](https://websitesetup.org/wp-content/uploads/2018/04/wsu-js-cheat-sheet.pdf)
+* [Python Crash Course](https://ehmatthes.github.io/pcc/cheatsheets/README.html)
+* [Beginner's Python Cheat Sheet](https://github.com/ehmatthes/pcc/releases/download/v1.0.0/beginners_python_cheat_sheet_pcc_all.pdf)
+* [Pysheeet](https://github.com/crazyguitar/pysheeet)
+* [Python Cheat Sheet](https://github.com/wilfredinni/python-cheatsheet)
+* [Comprehensive Python Cheatsheet](https://gto76.github.io/python-cheatsheet/)
 ## Books
-* [Eloquent JavaScript](https://eloquentjavascript.net/)
+* [Python Crash Course](https://nostarch.com/pythoncrashcourse)
 ## Courses
-* [The Complete JavaScript Course 2019: Build Real Projects!](https://www.udemy.com/the-complete-javascript-course/)
+* [Jessica McKellar at PyCon 2013](https://www.youtube.com/watch?v=rkx5_MRAV3A)
+* [Jessica McKellar at PyCon 2014](https://www.youtube.com/watch?v=MirG-vJOg04)
 
 ***
