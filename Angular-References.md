@@ -7,5 +7,6 @@
 ## Books
 * [Eloquent JavaScript](https://eloquentjavascript.net/)
 ## Courses
-*
+* [The Complete JavaScript Course 2019: Build Real Projects!](https://www.udemy.com/the-complete-javascript-course/)
+
 ***
