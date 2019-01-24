@@ -15,13 +15,4 @@
 ***
 ***
 
-## JavaScript
-### Websites
-* [Eloquent JavaScript](https://eloquentjavascript.net/)
-### Cheat Sheets
-* Cheatsheet one
-### Books
-* [Eloquent JavaScript](https://eloquentjavascript.net/)
-### Courses
-* Course one
 
