@@ -4,6 +4,7 @@
     * [Git and GitHub Learning Resources](https://help.github.com/articles/git-and-github-learning-resources/)
 * [GitHub Guides](https://guides.github.com/)
     * [Git Handbook](https://guides.github.com/introduction/git-handbook/)
+* [GitHub Learning Lab](https://lab.github.com/)
 * [Git Documentation](https://git-scm.com/doc)
 ### Cheat Sheets
 * [GitHub Cheat Sheet (Official)](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
