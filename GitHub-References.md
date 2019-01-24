@@ -8,7 +8,8 @@
 ### Cheat Sheets
 * [GitHub Cheat Sheet (Official)](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 ### Books
-* [Introducing GitHub](http://shop.oreilly.com/product/0636920067634.do) [We own this book]
+* [Introducing GitHub](http://shop.oreilly.com/product/0636920067634.do)
+* [Pro Git](https://git-scm.com/book/en/v2)
 ### Courses
 * [Git Tutorial](https://git-scm.com/docs/gittutorial)
 ***
