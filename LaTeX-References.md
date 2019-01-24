@@ -1,6 +1,8 @@
 ***
 # UNDER CONSTRUCTION
-<a href="https://www.codecogs.com/eqnedit.php?latex=\latex" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\latex" title="\latex" /></a>
+
+![](https://latex.codecogs.com/gif.latex?\latex)
+
 ## Websites
 * [Eloquent JavaScript](https://eloquentjavascript.net/)
 ## Cheat Sheets
