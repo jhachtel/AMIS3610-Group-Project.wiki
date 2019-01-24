@@ -1,7 +1,7 @@
 ***
 # UNDER CONSTRUCTION
 
-![LaTeX](https://latex.codecogs.com/gif.latex)
+<img src="https://latex.codecogs.com/gif.latex?\latex" title="\latex" />
 
 ## Websites
 * [Eloquent JavaScript](https://eloquentjavascript.net/)
