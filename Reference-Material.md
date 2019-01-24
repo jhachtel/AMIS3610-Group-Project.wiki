@@ -2,7 +2,7 @@
 
 
 ***
-## GitHub
+##GitHub
     ###Websites
     [GitHub Help Pages](https://help.github.com/)
     [GitHub Guides](https://guides.github.com/)
@@ -13,7 +13,7 @@
     ###Courses
 ***
 
-## JavaScript
+##JavaScript
     ###Websites
     [Eloquent JavaScript](https://eloquentjavascript.net/)
     ###Cheat Sheets
