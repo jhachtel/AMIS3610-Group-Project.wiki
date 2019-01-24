@@ -1,4 +1,4 @@
-# Welcome to the AMIS3610-Group-Project wiki!
+# Welcome to the AMIS3610 Group Project wiki!
 
 ### Getting us started:
 **The official guide to GitHub Wikis:** [GitHub Guide for Wikis](https://guides.github.com/features/wikis/)
