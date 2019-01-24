@@ -3,7 +3,7 @@
 ## Websites
 * [Eloquent JavaScript](https://eloquentjavascript.net/)
 ## Cheat Sheets
-* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#images) - [Adam Pritchard](https://github.com/adam-p)
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#images) by [Adam Pritchard](https://github.com/adam-p)
 ## Books
 * [Eloquent JavaScript](https://eloquentjavascript.net/)
 ## Courses
