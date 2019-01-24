@@ -21,10 +21,10 @@
 * [[HTML References]]
 * [[Java References]]
 * [[JavaScript References]]
+* [[LaTeX References]]
 * [[Node.js References]]
 * [[Python References]]
 ***
 ### Other
-* [[LaTeX References]]
 ***
 ***
