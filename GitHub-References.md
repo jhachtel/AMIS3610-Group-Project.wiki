@@ -13,6 +13,8 @@
 * [Pro Git](https://git-scm.com/book/en/v2)
 ### Courses
 * [Git Tutorial](https://git-scm.com/docs/gittutorial)
+### Videos
+* [How to use .gitignore](https://www.youtube.com/watch?v=_vejzukmn4s)
 ***
 ***
 
