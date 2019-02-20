@@ -1,11 +1,11 @@
 # Course Project Overview
 ***
 ## Scoring Rubric
-* Purpose: 5 points
-* Architecture: 5 points
-* Outcomes: 10 points
-* Outputs: 20 points
-* Presentation: 10 points
+* **Purpose:** 5 points
+* **Architecture:** 5 points
+* **Outcomes:** 10 points
+* **Outputs:** 20 points
+* **Presentation:** 10 points
 ### Total: 50 points
 ***
 ## Scoring - Purpose (5pts)
