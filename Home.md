@@ -27,6 +27,4 @@
 * [[Node.js References]]
 * [[Python References]]
 ***
-### Other
-***
 ***
