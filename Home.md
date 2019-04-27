@@ -9,6 +9,7 @@
 ## Project [[Rubric]]
 ***
 ## Reference Pages
+* [Making Code Changes](https://code.visualstudio.com/tutorials/static-website/code-change)
 * Azure [[Database Information]]
 * [DevDocs](https://devdocs.io/)
 ***
